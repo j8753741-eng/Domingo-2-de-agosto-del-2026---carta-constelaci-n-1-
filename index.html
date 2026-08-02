@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>La Constelación Que Guarda Tu Nombre ✨</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@400;600&display=swap');
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    min-height:100vh;
+    background:
+    radial-gradient(circle at top,#1b1640,#050510 70%);
+    color:white;
+    font-family:'Cormorant Garamond',serif;
+    overflow-x:hidden;
+}
+
+
+/* ESTRELLAS DEL CIELO */
+
+.star{
+    position:fixed;
+    width:3px;
+    height:3px;
+    background:white;
+    border-radius:50%;
+    animation:twinkle 3s infinite alternate;
+    opacity:.8;
+}
+
+@keyframes twinkle{
+    from{transform:scale(.8);opacity:.3;}
+    to{transform:scale(2);opacity:1;}
+}
+
+
+/* CONTENEDOR */
+
+.constellation{
+    position:relative;
+    max-width:850px;
+    margin:auto;
+    padding:60px 25px;
+}
+
+
+/* ESTRELLA PRINCIPAL */
+
+.main-star{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.main-star span{
+    font-size:70px;
+    display:block;
+    animation:pulse 3s infinite;
+}
+
+@keyframes pulse{
+    0%,100%{filter:drop-shadow(0 0 10px white);}
+    50%{filter:drop-shadow(0 0 35px #ffd6ff);}
+}
+
+h1{
+    font-family:'Cinzel',serif;
+    font-size:35px;
+    letter-spacing:2px;
+    text-align:center;
+    color:#fff;
+}
+
+.subtitle{
+    text-align:center;
+    font-size:25px;
+    color:#ffd6f7;
+}
+
+
+/* CARTA */
+
+.card{
+    margin-top:40px;
+    padding:35px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,.2);
+    box-shadow:0 0 40px rgba(255,180,255,.15);
+    line-height:1.8;
+    font-size:22px;
+}
+
+
+p{
+    margin-bottom:25px;
+}
+
+
+/* FRASE FINAL */
+
+.final{
+    margin-top:45px;
+    text-align:center;
+    font-size:26px;
+    color:#ffd9f8;
+    font-style:italic;
+}
+
+
+/* BOTÓN */
+
+.button{
+    display:block;
+    width:max-content;
+    margin:50px auto 20px;
+    padding:18px 35px;
+    border-radius:40px;
+    background:linear-gradient(45deg,#9b5cff,#ff7bd5);
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+    box-shadow:0 0 25px #c56cff;
+    transition:.4s;
+}
+
+.button:hover{
+    transform:scale(1.1);
+}
+
+
+/* CONSTELACIÓN CON LÍNEAS */
+
+.line{
+    position:absolute;
+    height:1px;
+    background:rgba(255,255,255,.25);
+    transform-origin:left center;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<script>
+// Crear estrellas aleatorias
+
+for(let i=0;i<120;i++){
+
+let star=document.createElement("div");
+star.className="star";
+
+star.style.left=Math.random()*100+"%";
+star.style.top=Math.random()*100+"%";
+
+star.style.animationDelay=Math.random()*5+"s";
+
+document.body.appendChild(star);
+
+}
+
+</script>
+
+
+
+<div class="constellation">
+
+
+<div class="main-star">
+
+<span>✦</span>
+
+<h1>
+LA CONSTELACIÓN QUE GUARDA TU NOMBRE
+</h1>
+
+<div class="subtitle">
+Para mi pequeña estrella eterna, la dueña de mi universo ✨
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+
+<p>
+Mi niña hermosa,
+</p>
+
+
+<p>
+Anoche cerré un capítulo muy especial de nuestra historia. Ese libro digital que escribí para ti terminó sus páginas, pero mi amor por ti nunca ha tenido un último capítulo. Por eso hoy nace algo nuevo, una forma diferente de seguir hablándote cada noche, como si cada estrella del cielo fuera una pequeña parte de todo lo que siento por ti.
+</p>
+
+
+<p>
+Esta noche quiero que mires estas palabras como una constelación hecha solamente para ti, porque aunque no pueda estar a tu lado ahora mismo, quiero que sientas mi amor acompañándote mientras trabajas y sigues dando lo mejor de ti.
+</p>
+
+
+<p>
+Sé que todavía falta un poco para volver a verte y que tendremos que esperar hasta mañana en la tarde para encontrarnos en el colegio, pero quiero que sepas que te extraño muchísimo. Extraño tus abrazos, tu sonrisa, esos momentos en los que simplemente estar contigo hace que todo se sienta más bonito.
+</p>
+
+
+<p>
+Mientras tú estás allá luchando contra el cansancio y trabajando hasta la mañana, yo quiero que recuerdes algo: hay alguien aquí pensando en ti, admirándote y sintiéndose orgulloso de la persona tan maravillosa que eres.
+</p>
+
+
+<p>
+Esta es la primera estrella de una nueva etapa, una estrella diferente a las páginas del libro, pero con el mismo propósito: recordarte cada noche que eres alguien demasiado especial para mí.
+</p>
+
+
+<p>
+Descansa cuando puedas, cuídate mucho y nunca olvides que mi corazón siempre encuentra el camino hacia ti, incluso cuando la distancia intenta separarnos.
+</p>
+
+
+<p>
+Te amo muchísimo, mi pequeña estrella eterna. ❤️✨
+</p>
+
+
+</div>
+
+
+
+<div class="final">
+
+"Y si algún día el universo entero olvidara cómo brillar, yo buscaría cada estrella perdida solamente para formar nuevamente tu nombre en el cielo, porque mi amor por ti no vive en un momento, ni en una página, ni en una noche... vive en cada latido de mi corazón. Gracias por ser mi lugar favorito, mi paz, mi alegría y la persona que hace que mis días tengan un significado diferente. Esta constelación será pequeña comparada con todo lo que siento, pero lleva algo infinito dentro de ella: todo mi amor para ti, VALERIA PETRO VILLAZÓN • MI NIÑA LINDA, la estrella que siempre elegiría incluso si tuviera que recorrer todo el universo para encontrarla otra vez." ❤️✨
+
+</div>
+
+
+
+<a class="button" href="AQUI_PONES_EL_LINK_DEL_POEMA">
+✦ Leer nuestro poema de esta noche ✦
+</a>
+
+
+</div>
+
+
+</body>
+  </html>
